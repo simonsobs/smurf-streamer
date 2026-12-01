@@ -25,7 +25,7 @@ root.FpgaTopLevel.AppTop.AppCore:
         lmsGain: 1
         lmsFreqHz: 1
         CryoChannels:                      # Cryo root
-            centerFrequency: 1
+            centerFrequencyMHz: 1
             amplitudeScale: 1
             etaMag: 1
             etaPhase: 1
