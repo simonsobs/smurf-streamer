@@ -45,11 +45,7 @@ def main():
 
     for i in range(8):
         meta_registers.extend([
-            f'{app_core}.SysgenCryo.Base[{i}].band',
-            f'{app_core}.SysgenCryo.Base[{i}].CryoChannels.etaMag',
-            f'{app_core}.SysgenCryo.Base[{i}].CryoChannels.etaPhase',
-            f'{app_core}.SysgenCryo.Base[{i}].CryoChannels.amplitudeScale',
-            f'{app_core}.SysgenCryo.Base[{i}].CryoChannels.centerFrequencyMHz'
+            f'{app_core}.SysgenCryo.Base[{i}].band'
         ])
 
     vgs = {
