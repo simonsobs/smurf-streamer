@@ -109,21 +109,21 @@ class VariableGroups:
 
         root.FpgaTopLevel.AppTop.AppCore:
             enableStreaming: (3, 1)
-            SysgenCryo.Base[{{range(4)}}]:
-                etaMagArray: 3
+            SysgenCryo.Base[{{range(4)}}].CryoChannels:
+                etaMag: 3
 
     will expand to ::
 
         {
             'root.FpgaTopLevel.AppTop.AppCore.enableStreaming':
                 {'groups': ['stream', 'publish'], 'pollInterval': 1}
-            'root.FpgaTopLevel.AppTop.AppCore.Base[0].etaMagArray':
+            'root.FpgaTopLevel.AppTop.AppCore.Base[0].CryoChannels.etaMag':
                 {'groups': ['stream', 'publish']}
-            'root.FpgaTopLevel.AppTop.AppCore.Base[1].etaMagArray':
+            'root.FpgaTopLevel.AppTop.AppCore.Base[1].CryoChannels.etaMag':
                 {'groups': ['stream', 'publish']}
-            'root.FpgaTopLevel.AppTop.AppCore.Base[2].etaMagArray':
+            'root.FpgaTopLevel.AppTop.AppCore.Base[2].CryoChannels.etaMag':
                 {'groups': ['stream', 'publish']}
-            'root.FpgaTopLevel.AppTop.AppCore.Base[3].etaMagArray':
+            'root.FpgaTopLevel.AppTop.AppCore.Base[3].CryoChannels.etaMag':
                 {'groups': ['stream', 'publish']}
         }
     """

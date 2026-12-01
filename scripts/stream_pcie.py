@@ -39,17 +39,17 @@ def main():
     meta_registers = [
         f'{app_core}.enableStreaming',
         'root.RogueVersion',
-        'root.RoueDirectory',
+        'root.RogueDirectory',
         'root.SmurfApplication',
     ]
 
     for i in range(8):
         meta_registers.extend([
             f'{app_core}.SysgenCryo.Base[{i}].band',
-            f'{app_core}.SysgenCryo.Base[{i}].etaMagArray',
-            f'{app_core}.SysgenCryo.Base[{i}].etaPhaseArray',
-            f'{app_core}.SysgenCryo.Base[{i}].amplitudeScaleArray',
-            f'{app_core}.SysgenCryo.Base[{i}].centerFrequencyArray'
+            f'{app_core}.SysgenCryo.Base[{i}].CryoChannels.etaMag',
+            f'{app_core}.SysgenCryo.Base[{i}].CryoChannels.etaPhase',
+            f'{app_core}.SysgenCryo.Base[{i}].CryoChannels.amplitudeScale',
+            f'{app_core}.SysgenCryo.Base[{i}].CryoChannels.centerFrequencyMHz'
         ])
 
     vgs = {
